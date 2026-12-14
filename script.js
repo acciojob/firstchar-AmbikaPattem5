@@ -1,11 +1,12 @@
 function firstChar(text) {
   // your code here
 	let trimmedValue = text.trim();
-	if(trimmedValue.charAt(0)!=" "){
-		return trimmedValue.charAt(0);
+	if(trimmedValue.charAt(0)==" "){
+		return " ";
 	}
 	else{
-		return " "
+		
+		return trimmedValue.charAt(0);
 	}
 	 
 }
