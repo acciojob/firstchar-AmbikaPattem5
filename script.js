@@ -1,10 +1,16 @@
 function firstChar(text) {
   // your code here
 	let trimmedValue = text.trim();
-	return trimmedValue.charAt(0)
+	if(trimmedValue.charAt(0)!=" "){
+		return trimmedValue.charAt(0);
+	}
+	else{
+		return " "
+	}
+	 
 }
 
 // Do not change the code below
 //Uncomment the following line to show the prompt popup
-const text = prompt("Enter text:");
-alert(firstChar(text));
+// const text = prompt("Enter text:");
+// alert(firstChar(text));
